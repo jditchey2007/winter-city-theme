@@ -1,0 +1,5 @@
+{
+  "name": "winter-city-theme",
+  "owner": { "name": "jditchey2007" },
+  "plugins": [{ "name": "winter-city", "source": "./" }]
+}
