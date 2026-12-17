@@ -1,5 +1,8 @@
 {
   "name": "winter-city-theme",
   "owner": { "name": "jditchey2007" },
-  "plugins": [{ "name": "winter-city", "source": "./" }]
+  "plugins": [
+    { "name": "winter-city", "source": "./" },
+    { "name": "credits-bar", "source": "./credits-bar" }
+  ]
 }

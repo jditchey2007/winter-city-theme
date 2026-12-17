@@ -1,0 +1,6 @@
+{
+  "name": "credits-bar",
+  "version": "0.1.0",
+  "description": "A bar above the prompt showing TubeAlfred credits remaining and Codex (OpenAI) money remaining.",
+  "types": "./types/index.d.ts"
+}
